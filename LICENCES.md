@@ -2,7 +2,8 @@
 
 Les fichiers `<version>.json` de ce dépôt contiennent les changements des listes de filtres ci-dessous depuis la version
 correspondante de Calme. Ce sont des données dérivées et **modifiées** : filtres convertis au format du navigateur, regroupés,
-dédoublonnés, et écartés quand le navigateur ne sait pas les appliquer. Aucun code ne passe par ces fichiers.
+dédoublonnés, et écartés quand le navigateur ne sait pas les appliquer. Ils ne contiennent aucun code : au plus le nom et les
+réglages de fonctions déjà présentes dans Calme.
 
 Ils réunissent des filtres sous GPL-3.0 (uBlock Origin) et des filtres proposés au choix sous GPL-3.0 ou CC BY-SA 3.0
 (EasyList, EasyPrivacy) : l'ensemble est distribué sous **GPL-3.0**, sans aucune garantie. Les règles tirées des listes
