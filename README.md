@@ -6,7 +6,8 @@ Mises à jour des listes de filtres de Calme, une extension de navigateur qui bl
   une fois par jour. Il n’y a rien à installer ici.
 - Ces fichiers ne contiennent que des données, jamais de code.
 - Chacun est signé. Calme refuse un fichier modifié, prévu pour une autre version, ou plus ancien que le sien.
-- Un robot les prépare chaque jour. Si un contrôle échoue, il ne publie rien.
+- Un robot (`.github/workflows/listes.yml`) les prépare ici deux fois par jour, avec le programme de Calme. Si une version
+  échoue à un contrôle, son fichier précédent reste en place. Les tickets sont ceux du robot.
 
 *Daily filter list updates for the Calme ad blocker, signed and fetched by the extension itself. Data only, no code.*
 
