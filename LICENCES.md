@@ -31,5 +31,7 @@ régionales restent en outre sous la licence de leur liste. La source modifiable
 | EasyList Czech and Slovak | <https://easylist-downloads.adblockplus.org/easylistczechslovak.txt> | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | RU AdList | <https://easylist-downloads.adblockplus.org/ruadlist.txt> | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 
-Auteurs : The EasyList authors (<https://easylist.to/>) et les contributeurs de chaque liste régionale ; Raymond Hill et les
-contributeurs de <https://github.com/uBlockOrigin/uAssets>. Les filtres propres à Calme sont sous licence MIT.
+Auteurs : The EasyList authors (<https://easylist.to/>) et les contributeurs de chaque liste régionale ; pour EasyList Czech and
+Slovak, tomasko126, Aslanex, vobruba-martin, Moskoe et Fanboy ; pour RU AdList, denis-ovs, Akuma (DemonSat), Radik245, Lain_13 et
+dimisa ; Raymond Hill et les contributeurs de <https://github.com/uBlockOrigin/uAssets>. Les filtres propres à Calme sont sous
+licence MIT.
